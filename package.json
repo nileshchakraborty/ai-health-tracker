@@ -17,7 +17,7 @@
     "grpc:serve": "npx tsx scripts/start-grpc.ts"
   },
   "dependencies": {
-    "@apollo/server": "^5.5.2",
+    "@apollo/server": "^5.5.4",
     "@as-integrations/next": "^4.1.0",
     "@grpc/grpc-js": "^1.14.7",
     "@grpc/proto-loader": "^0.8.1",
